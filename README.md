@@ -44,7 +44,7 @@
 
 - [HexaEngine/Hexa.NET.ImGui](https://github.com/HexaEngine/Hexa.NET.ImGui) - A .NET wrapper for the Dear ImGui.
 - [amasen02/fastdl](https://github.com/amasen02/fastdl) - FastDL (fdl) — a fast multi-connection segmented download accelerator (CLI, .NET 10): mirror striping, resume, folder crawl, zip extract/pack.
-- [xAwakenDeveloper/Snowy-Coordinates](https://github.com/xAwakenDeveloper/Snowy-Coordinates) - Mod that shows player current coordinates for My Winter Car.
+- [Awakenxxx/Snowy-Coordinates](https://github.com/Awakenxxx/Snowy-Coordinates) - Mod that shows player current coordinates for My Winter Car.
 
 ## C++ 
 

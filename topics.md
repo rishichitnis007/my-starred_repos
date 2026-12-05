@@ -252,7 +252,7 @@
 
 ## chrome-extension 
 
-- [ozankenangungor/ClearScroll](https://github.com/ozankenangungor/ClearScroll) - Chrome extension that blurs webpage text and images about topics you choose — powered by local LLM & vision models right in your browser.
+- [ozankenangungor/ClearScroll](https://github.com/ozankenangungor/ClearScroll) - Privacy-first browser extension for on-device semantic text filtering with Rust, WebAssembly and WebGPU.
 
 ## claude 
 
@@ -533,6 +533,7 @@
 ## machine-learning 
 
 - [streamlit/streamlit](https://github.com/streamlit/streamlit) - Streamlit — The agent-native framework for data apps and dashboards.
+- [ozankenangungor/ClearScroll](https://github.com/ozankenangungor/ClearScroll) - Privacy-first browser extension for on-device semantic text filtering with Rust, WebAssembly and WebGPU.
 
 ## macos 
 
@@ -696,6 +697,7 @@
 
 ## privacy 
 
+- [ozankenangungor/ClearScroll](https://github.com/ozankenangungor/ClearScroll) - Privacy-first browser extension for on-device semantic text filtering with Rust, WebAssembly and WebGPU.
 - [ignaciogarcia-dev/walty](https://github.com/ignaciogarcia-dev/walty) - On-chain crypto payment platform for individuals and businesses.
 
 ## productivity 
@@ -761,7 +763,7 @@
 - [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 - [rust-lang/rust](https://github.com/rust-lang/rust) - Empowering everyone to build reliable and efficient software.
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) - Next Generation Agentic Proxy for AI Agents and MCP servers
-- [ozankenangungor/ClearScroll](https://github.com/ozankenangungor/ClearScroll) - Chrome extension that blurs webpage text and images about topics you choose — powered by local LLM & vision models right in your browser.
+- [ozankenangungor/ClearScroll](https://github.com/ozankenangungor/ClearScroll) - Privacy-first browser extension for on-device semantic text filtering with Rust, WebAssembly and WebGPU.
 - [stamparm/maltrail](https://github.com/stamparm/maltrail) - Malicious traffic detection system
 
 ## security 
@@ -849,6 +851,7 @@
 - [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
 - [microsoft/vscode](https://github.com/microsoft/vscode) - Visual Studio Code
 - [TanStack/router](https://github.com/TanStack/router) - 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).
+- [ozankenangungor/ClearScroll](https://github.com/ozankenangungor/ClearScroll) - Privacy-first browser extension for on-device semantic text filtering with Rust, WebAssembly and WebGPU.
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript) - TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 - [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) - Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.
 - [PostHog/posthog](https://github.com/PostHog/posthog) - :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – c

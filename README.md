@@ -58,7 +58,7 @@
 
 ## Dart 
 
-- [pounat/absorb](https://github.com/pounat/absorb) - A cross platform Audiobookshelf client for Android and iOS
+- [pounat/absorb](https://github.com/pounat/absorb) - A cross platform Audiobookshelf & BookOrbit client for Android and iOS
 - [Dartians/Dart-Cheatsheet](https://github.com/Dartians/Dart-Cheatsheet) - 
 - [Jayasakthi-07/YouTube-Downloader](https://github.com/Jayasakthi-07/YouTube-Downloader) - YouTube Downloader is a web-based tool that lets users download YouTube videos and audio in multiple formats and qualities, including HD and 4K. It supports video, audio-only, playlists, subtitles, an
 

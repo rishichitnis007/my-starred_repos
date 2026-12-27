@@ -92,6 +92,7 @@
 - [opengl](#opengl)
 - [others](#others)
 - [parsing](#parsing)
+- [pixel-art](#pixel-art)
 - [portfolio](#portfolio)
 - [postgresql](#postgresql)
 - [privacy](#privacy)
@@ -157,6 +158,7 @@
 
 ## ai-agent 
 
+- [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
 - [todoforai/edge](https://github.com/todoforai/edge) - Legacy local connector for TODO for AI, no longer offered as a download. Use the Bridge: github.com/todoforai/bridge
 
 ## ai-agents 
@@ -314,6 +316,7 @@
 
 ## data-visualization 
 
+- [kkm6744/git-by-rail](https://github.com/kkm6744/git-by-rail) - Turn your GitHub contribution graph into an animated pixel train. 52 carriages, 364 windows, one SVG. Offline editor + GitHub Action. 🚂
 - [streamlit/streamlit](https://github.com/streamlit/streamlit) - Streamlit — The agent-native framework for data apps and dashboards.
 
 ## deep-learning 
@@ -358,6 +361,7 @@
 
 ## electron 
 
+- [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
 - [microsoft/vscode](https://github.com/microsoft/vscode) - Visual Studio Code
 
 ## emacs 
@@ -402,6 +406,7 @@
 
 ## git 
 
+- [kkm6744/git-by-rail](https://github.com/kkm6744/git-by-rail) - Turn your GitHub contribution graph into an animated pixel train. 52 carriages, 364 windows, one SVG. Offline editor + GitHub Action. 🚂
 - [sindresorhus/pure](https://github.com/sindresorhus/pure) - Pretty, minimal and fast ZSH prompt
 - [Mergifyio/mergify](https://github.com/Mergifyio/mergify) - Mergify Community Issue Tracker
 - [stefanzweifel/git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) - Automatically commit and push changed files back to GitHub with this GitHub Action for the 80% use case.
@@ -412,6 +417,7 @@
 
 ## github 
 
+- [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
 - [yogeshwaran01/github-stats-terminal-style](https://github.com/yogeshwaran01/github-stats-terminal-style) - Generate :octocat: Stats as like Terminal Interface with typing effects dynamically for your profile Readme
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) - 😎 A curated list of awesome GitHub Profile which updates in real time
 - [PiyushSuthar/github-readme-quotes](https://github.com/PiyushSuthar/github-readme-quotes) - 🔥 Add Programming Quotes To Your GitHub Readme
@@ -423,6 +429,7 @@
 
 ## github-api 
 
+- [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
 - [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) - Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.
 
 ## go 
@@ -444,6 +451,7 @@
 
 ## hacktoberfest 
 
+- [vn7n24fzkq/github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) - A tool to generate your GitHub summary card for profile README
 - [gautamkrishnar/blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) - Show your latest blog posts from any sources or StackOverflow activity or Youtube Videos on your GitHub profile/project readme automatically using the RSS feed
 - [unixorn/zsh-quickstart-kit](https://github.com/unixorn/zsh-quickstart-kit) - A simple ZSH quickstart for using ZSH, zgenom, oh-my-zsh and a curated list of extra plugins. It is designed to be easy to customize without requiring you to maintain your own fork.
 - [PiyushSuthar/github-readme-quotes](https://github.com/PiyushSuthar/github-readme-quotes) - 🔥 Add Programming Quotes To Your GitHub Readme
@@ -483,6 +491,7 @@
 
 ## javascript 
 
+- [kkm6744/git-by-rail](https://github.com/kkm6744/git-by-rail) - Turn your GitHub contribution graph into an animated pixel train. 52 carriages, 364 windows, one SVG. Offline editor + GitHub Action. 🚂
 - [yogeshwaran01/github-stats-terminal-style](https://github.com/yogeshwaran01/github-stats-terminal-style) - Generate :octocat: Stats as like Terminal Interface with typing effects dynamically for your profile Readme
 - [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 - [TanStack/router](https://github.com/TanStack/router) - 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).
@@ -552,11 +561,13 @@
 
 ## markdown 
 
+- [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
 - [Ileriayo/markdown-badges](https://github.com/Ileriayo/markdown-badges) - The largest curated collection of markdown badges for your personal developer branding, profile, and projects.
 - [Anmol-Baranwal/Cool-GIFs-For-GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) - 🤝 Awesome List of GIFs & avatars to use in GitHub.
 
 ## mcp 
 
+- [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
 - [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) - Next Generation Agentic Proxy for AI Agents and MCP servers
 - [Raj-glitch-max/atlas](https://github.com/Raj-glitch-max/atlas) - Capability delegation and authorization for AI agents: scoped, attenuable tokens bound to SPIFFE workload identity and verified fully offline. Go, SPIRE, gRPC, MCP.
@@ -684,6 +695,10 @@
 ## parsing 
 
 - [pydantic/pydantic](https://github.com/pydantic/pydantic) - Data validation using Python type hints
+
+## pixel-art 
+
+- [kkm6744/git-by-rail](https://github.com/kkm6744/git-by-rail) - Turn your GitHub contribution graph into an animated pixel train. 52 carriages, 364 windows, one SVG. Offline editor + GitHub Action. 🚂
 
 ## portfolio 
 

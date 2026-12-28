@@ -52,7 +52,9 @@
 - [ethereum](#ethereum)
 - [express](#express)
 - [fastapi](#fastapi)
+- [flask](#flask)
 - [framework](#framework)
+- [frontend](#frontend)
 - [game-development](#game-development)
 - [game-engine](#game-engine)
 - [gamedev](#gamedev)
@@ -123,6 +125,7 @@
 - [typescript](#typescript)
 - [ui](#ui)
 - [v2ray](#v2ray)
+- [video](#video)
 - [visual-studio-code](#visual-studio-code)
 - [vscode](#vscode)
 - [vue](#vue)
@@ -137,6 +140,7 @@
 
 ## agent 
 
+- [proactive-agent/workbench](https://github.com/proactive-agent/workbench) - Desktop app built on Claude Code harness for proactive engineers.
 - [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 
 ## agentic-ai 
@@ -180,6 +184,7 @@
 
 ## animation 
 
+- [AayushBharti/boing](https://github.com/AayushBharti/boing) - Toasts with real spring physics for React.
 - [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) - Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine
 
 ## ansible 
@@ -203,6 +208,7 @@
 
 ## awesome 
 
+- [DMS-Menula/developer-starter-pack-2027](https://github.com/DMS-Menula/developer-starter-pack-2027) - 🚀 Everything a developer needs in 2027 tools, AI resources, roadmaps, projects & free platforms.
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) - 😎 A curated list of awesome GitHub Profile which updates in real time
 - [rothgar/awesome-tmux](https://github.com/rothgar/awesome-tmux) - A list of awesome resources for tmux
 - [RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) - Awesome list of open-source startup alternatives to well-known SaaS products 🚀
@@ -214,6 +220,7 @@
 
 ## awesome-list 
 
+- [DMS-Menula/developer-starter-pack-2027](https://github.com/DMS-Menula/developer-starter-pack-2027) - 🚀 Everything a developer needs in 2027 tools, AI resources, roadmaps, projects & free platforms.
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) - 😎 A curated list of awesome GitHub Profile which updates in real time
 - [rothgar/awesome-tmux](https://github.com/rothgar/awesome-tmux) - A list of awesome resources for tmux
 - [RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) - Awesome list of open-source startup alternatives to well-known SaaS products 🚀
@@ -258,16 +265,20 @@
 
 ## claude 
 
+- [d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge) - Openbridge - Run Claude Code, Codex, Antigravity, OpenCode, Gemini CLI, or serve mode on OpenCode models, signed-in CLIs, API keys, or local servers. OpenBridge starts a short-lived local gateway on 1
+- [proactive-agent/workbench](https://github.com/proactive-agent/workbench) - Desktop app built on Claude Code harness for proactive engineers.
 - [todoforai/edge](https://github.com/todoforai/edge) - Legacy local connector for TODO for AI, no longer offered as a download. Use the Bridge: github.com/todoforai/bridge
 - [Priyanshu-byte-coder/contextrot](https://github.com/Priyanshu-byte-coder/contextrot) - Find out where your coding agent starts degrading. Personal context-rot analytics from your own sessions - 100% local, zero-config: uvx contextrot
 
 ## claude-code 
 
+- [d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge) - Openbridge - Run Claude Code, Codex, Antigravity, OpenCode, Gemini CLI, or serve mode on OpenCode models, signed-in CLIs, API keys, or local servers. OpenBridge starts a short-lived local gateway on 1
 - [youssofal/MTPLX](https://github.com/youssofal/MTPLX) - The project that brought MTP to the Mac. Run Qwen 4 35B, Mistral 5 Nano, Flash-Next and Inkling 2 Mini on Apple Silicon, with pictures and coding agents like Claude Code, Codex and OpenCode. You choos
 - [Priyanshu-byte-coder/contextrot](https://github.com/Priyanshu-byte-coder/contextrot) - Find out where your coding agent starts degrading. Personal context-rot analytics from your own sessions - 100% local, zero-config: uvx contextrot
 
 ## cli 
 
+- [shaikashfaaqhamja/rewatch](https://github.com/shaikashfaaqhamja/rewatch) - Turn long videos into short captioned clips, locally. No API keys.
 - [gazorby/fifc](https://github.com/gazorby/fifc) - 🐠 Configurable fzf completions for fish shell
 - [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 - [BradenM/micropy-cli](https://github.com/BradenM/micropy-cli) - Micropython Project Management Tool with VSCode support, Linting, Intellisense, Dependency Management, and more!
@@ -330,6 +341,7 @@
 
 ## developer-tools 
 
+- [DMS-Menula/developer-starter-pack-2027](https://github.com/DMS-Menula/developer-starter-pack-2027) - 🚀 Everything a developer needs in 2027 tools, AI resources, roadmaps, projects & free platforms.
 - [yogeshwaran01/github-stats-terminal-style](https://github.com/yogeshwaran01/github-stats-terminal-style) - Generate :octocat: Stats as like Terminal Interface with typing effects dynamically for your profile Readme
 - [streamlit/streamlit](https://github.com/streamlit/streamlit) - Streamlit — The agent-native framework for data apps and dashboards.
 - [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) - Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.
@@ -386,10 +398,18 @@
 - [redis/fastapi-redis-sdk](https://github.com/redis/fastapi-redis-sdk) - FastAPI SDK for Redis
 - [syfr512/SweetrollLM](https://github.com/syfr512/SweetrollLM) - Local-first AI chat client combining SillyTavern-style character cards, LM Studio-style GGUF model management, Ollama/OpenAI-compatible APIs, and an agentic workspace.
 
+## flask 
+
+- [pallets/flask](https://github.com/pallets/flask) - The Python micro framework for building web applications.
+
 ## framework 
 
 - [TanStack/router](https://github.com/TanStack/router) - 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).
 - [ocornut/imgui](https://github.com/ocornut/imgui) - Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies
+
+## frontend 
+
+- [DMS-Menula/developer-starter-pack-2027](https://github.com/DMS-Menula/developer-starter-pack-2027) - 🚀 Everything a developer needs in 2027 tools, AI resources, roadmaps, projects & free platforms.
 
 ## game-development 
 
@@ -417,6 +437,7 @@
 
 ## github 
 
+- [sahitya1903/resume-syncer](https://github.com/sahitya1903/resume-syncer) - A GitHub Actions workflow that fetches your latest Overleaf resume, stores it in GitHub, uploads it to Google Drive, and updates external portfolio repositories automatically.
 - [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
 - [yogeshwaran01/github-stats-terminal-style](https://github.com/yogeshwaran01/github-stats-terminal-style) - Generate :octocat: Stats as like Terminal Interface with typing effects dynamically for your profile Readme
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) - 😎 A curated list of awesome GitHub Profile which updates in real time
@@ -587,6 +608,7 @@
 
 ## nextjs 
 
+- [AayushBharti/boing](https://github.com/AayushBharti/boing) - Toasts with real spring physics for React.
 - [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) - Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.
 - [oscar-castaneda-dev/oscar-castaneda-website](https://github.com/oscar-castaneda-dev/oscar-castaneda-website) - Personal website showcasing my work in full-stack development, AI, and software engineering.
 
@@ -597,6 +619,7 @@
 
 ## open-source 
 
+- [kuldeeprajput-dev/macos-portfolio](https://github.com/kuldeeprajput-dev/macos-portfolio) - A fully responsive, open-source macOS-inspired developer portfolio with 25+ interactive apps, smooth animations, Siri AI, and a realistic desktop experience.
 - [meaningful-ooo/sponge](https://github.com/meaningful-ooo/sponge) - 🧽 Clean fish history from typos automatically
 - [aymandakirgh/ghnotch](https://github.com/aymandakirgh/ghnotch) - Free open-source macOS notch utility with AI command bar. Media controls, calendar, file shelf, battery HUD — all in your notch. MIT license.
 - [dweep-desai/FaceGate-Mac](https://github.com/dweep-desai/FaceGate-Mac) - World's first Face Authentication enabled MacOS App-locker, completely free and open-source. Unlock your Mac apps using Face , TouchID or password. Completely local and encrypted - your data never lea
@@ -616,6 +639,10 @@
 
 ## others 
 
+- [JGS-Team/ParrotBoost](https://github.com/JGS-Team/ParrotBoost) - ParrotBoost is a Windows 10/11 optimization tool focused on improving system performance, responsiveness, and stability. It helps reduce system bloat by managing unnecessary services, cleaning tempora
+- [s2rn/cerberust](https://github.com/s2rn/cerberust) - CLI 사이버 보안 도구
+- [abdulwahabXD/Bugloom](https://github.com/abdulwahabXD/Bugloom) - Privacy-first browser session replay and debugging. Capture interactions, replay sessions, inspect errors, and resolve bugs with confidence.
+- [myrotvorets/set-commit-status-action](https://github.com/myrotvorets/set-commit-status-action) - GitHub Action to set commit status
 - [leeoniya/uFuzzy](https://github.com/leeoniya/uFuzzy) - A tiny, efficient fuzzy search that doesn't suck
 - [rishichitnis007/hello-world](https://github.com/rishichitnis007/hello-world) - Hello World in all existing Programming Languages
 - [antirez/h3.c](https://github.com/antirez/h3.c) - MiniMax H3 inference engine for Mac computers
@@ -717,6 +744,7 @@
 
 ## productivity 
 
+- [DMS-Menula/developer-starter-pack-2027](https://github.com/DMS-Menula/developer-starter-pack-2027) - 🚀 Everything a developer needs in 2027 tools, AI resources, roadmaps, projects & free platforms.
 - [aymandakirgh/ghnotch](https://github.com/aymandakirgh/ghnotch) - Free open-source macOS notch utility with AI command bar. Media controls, calendar, file shelf, battery HUD — all in your notch. MIT license.
 - [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) - Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.
 - [MichaelAquilina/zsh-you-should-use](https://github.com/MichaelAquilina/zsh-you-should-use) - 📎 ZSH plugin that reminds you to use existing aliases for commands you just typed
@@ -731,6 +759,8 @@
 
 ## python 
 
+- [pallets/flask](https://github.com/pallets/flask) - The Python micro framework for building web applications.
+- [shaikashfaaqhamja/rewatch](https://github.com/shaikashfaaqhamja/rewatch) - Turn long videos into short captioned clips, locally. No API keys.
 - [Kludex/starlette](https://github.com/Kludex/starlette) - The little ASGI framework that shines. 🌟
 - [celery/celery](https://github.com/celery/celery) - Distributed Task Queue (development branch)
 - [streamlit/streamlit](https://github.com/streamlit/streamlit) - Streamlit — The agent-native framework for data apps and dashboards.
@@ -759,6 +789,7 @@
 
 ## react 
 
+- [AayushBharti/boing](https://github.com/AayushBharti/boing) - Toasts with real spring physics for React.
 - [TanStack/router](https://github.com/TanStack/router) - 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).
 - [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) - Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.
 - [PostHog/posthog](https://github.com/PostHog/posthog) - :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – c
@@ -862,6 +893,7 @@
 
 ## typescript 
 
+- [AayushBharti/boing](https://github.com/AayushBharti/boing) - Toasts with real spring physics for React.
 - [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 - [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 - [microsoft/vscode](https://github.com/microsoft/vscode) - Visual Studio Code
@@ -883,6 +915,10 @@
 ## v2ray 
 
 - [hidessh99/xray-publik](https://github.com/hidessh99/xray-publik) - auto installer Xray
+
+## video 
+
+- [shaikashfaaqhamja/rewatch](https://github.com/shaikashfaaqhamja/rewatch) - Turn long videos into short captioned clips, locally. No API keys.
 
 ## visual-studio-code 
 

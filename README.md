@@ -42,6 +42,7 @@
 
 ## C# # 
 
+- [JGS-Team/ParrotBoost](https://github.com/JGS-Team/ParrotBoost) - ParrotBoost is a Windows 10/11 optimization tool focused on improving system performance, responsiveness, and stability. It helps reduce system bloat by managing unnecessary services, cleaning tempora
 - [HexaEngine/Hexa.NET.ImGui](https://github.com/HexaEngine/Hexa.NET.ImGui) - A .NET wrapper for the Dear ImGui.
 - [amasen02/fastdl](https://github.com/amasen02/fastdl) - FastDL (fdl) — a fast multi-connection segmented download accelerator (CLI, .NET 10): mirror striping, resume, folder crawl, zip extract/pack.
 - [Awakenxxx/Snowy-Coordinates](https://github.com/Awakenxxx/Snowy-Coordinates) - Mod that shows player current coordinates for My Winter Car.
@@ -93,6 +94,8 @@
 
 ## JavaScript 
 
+- [kuldeeprajput-dev/macos-portfolio](https://github.com/kuldeeprajput-dev/macos-portfolio) - A fully responsive, open-source macOS-inspired developer portfolio with 25+ interactive apps, smooth animations, Siri AI, and a realistic desktop experience.
+- [d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge) - Openbridge - Run Claude Code, Codex, Antigravity, OpenCode, Gemini CLI, or serve mode on OpenCode models, signed-in CLIs, API keys, or local servers. OpenBridge starts a short-lived local gateway on 1
 - [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
 - [kkm6744/git-by-rail](https://github.com/kkm6744/git-by-rail) - Turn your GitHub contribution graph into an animated pixel train. 52 carriages, 364 windows, one SVG. Offline editor + GitHub Action. 🚂
 - [leeoniya/uFuzzy](https://github.com/leeoniya/uFuzzy) - A tiny, efficient fuzzy search that doesn't suck
@@ -125,6 +128,7 @@
 
 ## Others 
 
+- [DMS-Menula/developer-starter-pack-2027](https://github.com/DMS-Menula/developer-starter-pack-2027) - 🚀 Everything a developer needs in 2027 tools, AI resources, roadmaps, projects & free platforms.
 - [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) - 😎 A curated list of awesome GitHub Profile which updates in real time
 - [rothgar/awesome-tmux](https://github.com/rothgar/awesome-tmux) - A list of awesome resources for tmux
@@ -147,6 +151,9 @@
 
 ## Python 
 
+- [pallets/flask](https://github.com/pallets/flask) - The Python micro framework for building web applications.
+- [sahitya1903/resume-syncer](https://github.com/sahitya1903/resume-syncer) - A GitHub Actions workflow that fetches your latest Overleaf resume, stores it in GitHub, uploads it to Google Drive, and updates external portfolio repositories automatically.
+- [shaikashfaaqhamja/rewatch](https://github.com/shaikashfaaqhamja/rewatch) - Turn long videos into short captioned clips, locally. No API keys.
 - [Kludex/starlette](https://github.com/Kludex/starlette) - The little ASGI framework that shines. 🌟
 - [celery/celery](https://github.com/celery/celery) - Distributed Task Queue (development branch)
 - [youssofal/MTPLX](https://github.com/youssofal/MTPLX) - The project that brought MTP to the Mac. Run Qwen 4 35B, Mistral 5 Nano, Flash-Next and Inkling 2 Mini on Apple Silicon, with pictures and coding agents like Claude Code, Codex and OpenCode. You choos
@@ -188,6 +195,7 @@
 
 ## Rust 
 
+- [s2rn/cerberust](https://github.com/s2rn/cerberust) - CLI 사이버 보안 도구
 - [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 - [rust-lang/rust](https://github.com/rust-lang/rust) - Empowering everyone to build reliable and efficient software.
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) - Next Generation Agentic Proxy for AI Agents and MCP servers
@@ -246,6 +254,10 @@
 
 ## TypeScript 
 
+- [AayushBharti/boing](https://github.com/AayushBharti/boing) - Toasts with real spring physics for React.
+- [proactive-agent/workbench](https://github.com/proactive-agent/workbench) - Desktop app built on Claude Code harness for proactive engineers.
+- [abdulwahabXD/Bugloom](https://github.com/abdulwahabXD/Bugloom) - Privacy-first browser session replay and debugging. Capture interactions, replay sessions, inspect errors, and resolve bugs with confidence.
+- [myrotvorets/set-commit-status-action](https://github.com/myrotvorets/set-commit-status-action) - GitHub Action to set commit status
 - [vn7n24fzkq/github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) - A tool to generate your GitHub summary card for profile README
 - [yogeshwaran01/github-stats-terminal-style](https://github.com/yogeshwaran01/github-stats-terminal-style) - Generate :octocat: Stats as like Terminal Interface with typing effects dynamically for your profile Readme
 - [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.

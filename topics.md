@@ -639,6 +639,8 @@
 
 ## others 
 
+- [openresty/openresty](https://github.com/openresty/openresty) - High Performance Web Platform Based on Nginx and LuaJIT
+- [jbeder/yaml-cpp](https://github.com/jbeder/yaml-cpp) - A YAML parser and emitter in C++
 - [JGS-Team/ParrotBoost](https://github.com/JGS-Team/ParrotBoost) - ParrotBoost is a Windows 10/11 optimization tool focused on improving system performance, responsiveness, and stability. It helps reduce system bloat by managing unnecessary services, cleaning tempora
 - [s2rn/cerberust](https://github.com/s2rn/cerberust) - CLI 사이버 보안 도구
 - [abdulwahabXD/Bugloom](https://github.com/abdulwahabXD/Bugloom) - Privacy-first browser session replay and debugging. Capture interactions, replay sessions, inspect errors, and resolve bugs with confidence.
@@ -680,7 +682,6 @@
 - [Herorif/GLiM](https://github.com/Herorif/GLiM) - Generative Lightweight Interaction Manifest: An RPG-style state-driven dev framework for Claude Code
 - [fubaduba/vendor-performance-analyst](https://github.com/fubaduba/vendor-performance-analyst) - 
 - [Monier-Ayman/Atm-Simulator](https://github.com/Monier-Ayman/Atm-Simulator) - 
-- [jbeder/yaml-cpp](https://github.com/jbeder/yaml-cpp) - A YAML parser and emitter in C++
 - [TheScienceElf/Blocks-TI-84](https://github.com/TheScienceElf/Blocks-TI-84) - A Minecraft-esque game for the TI 84 CE calculator.
 - [Platane/snk](https://github.com/Platane/snk) - 🟩⬜ Generates a snake game from a github user contributions graph and output a screen capture as animated svg or gif
 - [romkatv/zsh-defer](https://github.com/romkatv/zsh-defer) - Deferred execution of Zsh commands

@@ -6,6 +6,7 @@
 ## Contents
 
 - [agent](#agent)
+- [agent-skills](#agent-skills)
 - [agentic-ai](#agentic-ai)
 - [agents](#agents)
 - [ai](#ai)
@@ -84,6 +85,7 @@
 - [malware](#malware)
 - [markdown](#markdown)
 - [mcp](#mcp)
+- [mcp-server](#mcp-server)
 - [microsoft](#microsoft)
 - [minecraft](#minecraft)
 - [mysql](#mysql)
@@ -142,6 +144,10 @@
 
 - [proactive-agent/workbench](https://github.com/proactive-agent/workbench) - Desktop app built on Claude Code harness for proactive engineers.
 - [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
+
+## agent-skills 
+
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 ## agentic-ai 
 
@@ -272,12 +278,15 @@
 
 ## claude-code 
 
+- [gitranks/gitranks-ui](https://github.com/gitranks/gitranks-ui) - GitHub rankings, analytics and README badges for developers, repositories and organizations.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 - [d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge) - Openbridge - Run Claude Code, Codex, Antigravity, OpenCode, Gemini CLI, or serve mode on OpenCode models, signed-in CLIs, API keys, or local servers. OpenBridge starts a short-lived local gateway on 1
 - [youssofal/MTPLX](https://github.com/youssofal/MTPLX) - The project that brought MTP to the Mac. Run Qwen 4 35B, Mistral 5 Nano, Flash-Next and Inkling 2 Mini on Apple Silicon, with pictures and coding agents like Claude Code, Codex and OpenCode. You choos
 - [Priyanshu-byte-coder/contextrot](https://github.com/Priyanshu-byte-coder/contextrot) - Find out where your coding agent starts degrading. Personal context-rot analytics from your own sessions - 100% local, zero-config: uvx contextrot
 
 ## cli 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [shaikashfaaqhamja/rewatch](https://github.com/shaikashfaaqhamja/rewatch) - Turn long videos into short captioned clips, locally. No API keys.
 - [gazorby/fifc](https://github.com/gazorby/fifc) - 🐠 Configurable fzf completions for fish shell
 - [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
@@ -291,6 +300,7 @@
 
 ## compiler 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [rust-lang/rust](https://github.com/rust-lang/rust) - Empowering everyone to build reliable and efficient software.
 
 ## computer-vision 
@@ -437,6 +447,7 @@
 
 ## github 
 
+- [gitranks/gitranks-ui](https://github.com/gitranks/gitranks-ui) - GitHub rankings, analytics and README badges for developers, repositories and organizations.
 - [sahitya1903/resume-syncer](https://github.com/sahitya1903/resume-syncer) - A GitHub Actions workflow that fetches your latest Overleaf resume, stores it in GitHub, uploads it to Google Drive, and updates external portfolio repositories automatically.
 - [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
 - [yogeshwaran01/github-stats-terminal-style](https://github.com/yogeshwaran01/github-stats-terminal-style) - Generate :octocat: Stats as like Terminal Interface with typing effects dynamically for your profile Readme
@@ -594,6 +605,10 @@
 - [Raj-glitch-max/atlas](https://github.com/Raj-glitch-max/atlas) - Capability delegation and authorization for AI agents: scoped, attenuable tokens bound to SPIFFE workload identity and verified fully offline. Go, SPIRE, gRPC, MCP.
 - [todoforai/edge](https://github.com/todoforai/edge) - Legacy local connector for TODO for AI, no longer offered as a download. Use the Bridge: github.com/todoforai/bridge
 
+## mcp-server 
+
+- [gitranks/gitranks-ui](https://github.com/gitranks/gitranks-ui) - GitHub rankings, analytics and README badges for developers, repositories and organizations.
+
 ## microsoft 
 
 - [microsoft/vscode](https://github.com/microsoft/vscode) - Visual Studio Code
@@ -726,6 +741,7 @@
 
 ## pixel-art 
 
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 - [kkm6744/git-by-rail](https://github.com/kkm6744/git-by-rail) - Turn your GitHub contribution graph into an animated pixel train. 52 carriages, 364 windows, one SVG. Offline editor + GitHub Action. 🚂
 
 ## portfolio 
@@ -752,6 +768,7 @@
 
 ## programming-language 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [golang/go](https://github.com/golang/go) - The Go programming language
 
 ## pwa 

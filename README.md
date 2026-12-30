@@ -32,6 +32,7 @@
 
 ## C 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [openresty/openresty](https://github.com/openresty/openresty) - High Performance Web Platform Based on Nginx and LuaJIT
 - [rishichitnis007/hello-world](https://github.com/rishichitnis007/hello-world) - Hello World in all existing Programming Languages
 - [antirez/h3.c](https://github.com/antirez/h3.c) - MiniMax H3 inference engine for Mac computers
@@ -152,6 +153,7 @@
 
 ## Python 
 
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 - [pallets/flask](https://github.com/pallets/flask) - The Python micro framework for building web applications.
 - [sahitya1903/resume-syncer](https://github.com/sahitya1903/resume-syncer) - A GitHub Actions workflow that fetches your latest Overleaf resume, stores it in GitHub, uploads it to Google Drive, and updates external portfolio repositories automatically.
 - [shaikashfaaqhamja/rewatch](https://github.com/shaikashfaaqhamja/rewatch) - Turn long videos into short captioned clips, locally. No API keys.
@@ -255,6 +257,7 @@
 
 ## TypeScript 
 
+- [gitranks/gitranks-ui](https://github.com/gitranks/gitranks-ui) - GitHub rankings, analytics and README badges for developers, repositories and organizations.
 - [AayushBharti/boing](https://github.com/AayushBharti/boing) - Toasts with real spring physics for React.
 - [proactive-agent/workbench](https://github.com/proactive-agent/workbench) - Desktop app built on Claude Code harness for proactive engineers.
 - [abdulwahabXD/Bugloom](https://github.com/abdulwahabXD/Bugloom) - Privacy-first browser session replay and debugging. Capture interactions, replay sessions, inspect errors, and resolve bugs with confidence.

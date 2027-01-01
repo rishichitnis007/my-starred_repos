@@ -153,7 +153,7 @@
 
 ## Python 
 
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C
 - [pallets/flask](https://github.com/pallets/flask) - The Python micro framework for building web applications.
 - [sahitya1903/resume-syncer](https://github.com/sahitya1903/resume-syncer) - A GitHub Actions workflow that fetches your latest Overleaf resume, stores it in GitHub, uploads it to Google Drive, and updates external portfolio repositories automatically.
 - [shaikashfaaqhamja/rewatch](https://github.com/shaikashfaaqhamja/rewatch) - Turn long videos into short captioned clips, locally. No API keys.

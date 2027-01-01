@@ -29,6 +29,7 @@
 - [chrome-extension](#chrome-extension)
 - [claude](#claude)
 - [claude-code](#claude-code)
+- [claude-skills](#claude-skills)
 - [cli](#cli)
 - [compiler](#compiler)
 - [computer-vision](#computer-vision)
@@ -63,6 +64,7 @@
 - [github](#github)
 - [github-api](#github-api)
 - [go](#go)
+- [godot](#godot)
 - [golang](#golang)
 - [gui](#gui)
 - [hacktoberfest](#hacktoberfest)
@@ -147,7 +149,7 @@
 
 ## agent-skills 
 
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C
 
 ## agentic-ai 
 
@@ -279,10 +281,14 @@
 ## claude-code 
 
 - [gitranks/gitranks-ui](https://github.com/gitranks/gitranks-ui) - GitHub rankings, analytics and README badges for developers, repositories and organizations.
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C
 - [d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge) - Openbridge - Run Claude Code, Codex, Antigravity, OpenCode, Gemini CLI, or serve mode on OpenCode models, signed-in CLIs, API keys, or local servers. OpenBridge starts a short-lived local gateway on 1
 - [youssofal/MTPLX](https://github.com/youssofal/MTPLX) - The project that brought MTP to the Mac. Run Qwen 4 35B, Mistral 5 Nano, Flash-Next and Inkling 2 Mini on Apple Silicon, with pictures and coding agents like Claude Code, Codex and OpenCode. You choos
 - [Priyanshu-byte-coder/contextrot](https://github.com/Priyanshu-byte-coder/contextrot) - Find out where your coding agent starts degrading. Personal context-rot analytics from your own sessions - 100% local, zero-config: uvx contextrot
+
+## claude-skills 
+
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C
 
 ## cli 
 
@@ -423,6 +429,7 @@
 
 ## game-development 
 
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C
 - [Turtle-PB/imgui_xl](https://github.com/Turtle-PB/imgui_xl) - Dear ImGui XL - Enhanced fork for community contributions, backend improvements, and extended examples. Bloat-free Graphical User interface for C++ with minimal dependencies.
 - [ocornut/imgui](https://github.com/ocornut/imgui) - Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies
 
@@ -432,6 +439,7 @@
 
 ## gamedev 
 
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C
 - [ocornut/imgui](https://github.com/ocornut/imgui) - Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies
 
 ## git 
@@ -468,6 +476,10 @@
 
 - [soroushalinia/backupd](https://github.com/soroushalinia/backupd) - Declarative S3-compatible backup daemon: incremental delta backups, AES-256-GCM encryption, retention policies, cron scheduling, and hooks
 - [golang/go](https://github.com/golang/go) - The Go programming language
+
+## godot 
+
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C
 
 ## golang 
 
@@ -742,7 +754,7 @@
 
 ## pixel-art 
 
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C
 - [kkm6744/git-by-rail](https://github.com/kkm6744/git-by-rail) - Turn your GitHub contribution graph into an animated pixel train. 52 carriages, 364 windows, one SVG. Offline editor + GitHub Action. 🚂
 
 ## portfolio 
